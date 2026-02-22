@@ -1,0 +1,20 @@
+{
+  "name": "linkedin-cleaner",
+  "version": "1.0.0",
+  "description": "Remove LinkedIn connections by location filter using Playwright",
+  "type": "module",
+  "bin": {
+    "linkedin-cleaner": "./bin/cli.js"
+  },
+  "scripts": {
+    "login": "node --env-file=.env bin/login.js 2>/dev/null || node bin/login.js",
+    "clean": "node --env-file=.env bin/clean.js 2>/dev/null || node bin/clean.js",
+    "postinstall": "npx playwright install chromium"
+  },
+  "keywords": ["linkedin", "playwright", "connections", "cleaner", "automation"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "playwright": "^1.50.0"
+  }
+}
